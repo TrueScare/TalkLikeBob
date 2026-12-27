@@ -1,0 +1,16 @@
+body main * {
+    display: block;
+}
+
+.app {
+    width: 80%;
+    margin: auto;
+}
+
+output {
+    width: fit-content;
+    min-width: 100px;
+    min-height: 18px;
+    padding: 2px;
+    font-size: 16px;
+}
