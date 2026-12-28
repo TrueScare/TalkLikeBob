@@ -1,15 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
-    let container = document.querySelector('#app');
     // init input
-    let input = document.createElement('textarea');
-    input.id = 'input';
-    input.placeholder = "Enter text here";
+    let input = document.querySelector('#input');
     // init output
-    let output = document.createElement('output');
-    output.type = 'text';
-    output.id = 'output';
-    output.clipboard = true;
-    output.style = 'border: 1px solid black;'
+    let output = document.querySelector('#output');
 
     // setup transformation functions via events
     input.addEventListener('input', (e) => {
@@ -34,8 +27,5 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // mount to container
-    container.appendChild(input);
-    container.appendChild(output);
-
     input.focus();
 });
